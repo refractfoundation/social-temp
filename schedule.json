@@ -1,0 +1,1425 @@
+{
+ "times": {
+  "tz": "Europe/London",
+  "linkedin": "07:45",
+  "instagram": "17:45",
+  "facebook": "19:30"
+ },
+ "channels": {
+  "linkedin": "6b1282448541f09ecb403fdc",
+  "facebook": "6b1282778541f09ecb4042f5",
+  "instagram": "6b1283478541f09ecb404e5e"
+ },
+ "organizationId": "6b12822bffa16bae536c5740",
+ "posts": [
+  {
+   "order": 1,
+   "id": "P01",
+   "date": "2026-12-04",
+   "format": "banner",
+   "linkedin": {
+    "text": "Know your digital future.\n\nRefract is a youth-led initiative in the West Midlands. We close gaps in digital skills, confidence and opportunity, from basic smartphone use to online safety and AI.\n\nOur Census asks students and staff how they really use technology: what they can access, how confident they feel, what keeps them safe and where they need support.\n\nOver the coming weeks we will share what one West Midlands secondary school told us, and what we think schools should do about it.\n\nFollow along. If you lead a school, trust or council in the region, we would love to hear from you.\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalLiteracy #WestMidlands #YouthLed",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P01.png",
+       "alt": "Dark green banner with the Refract Foundation logo and the words Know your digital future."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "Know your digital future.\n\nRefract is a youth-led initiative in the West Midlands. We close gaps in digital skills, confidence and opportunity, from basic smartphone use to online safety and AI.\n\nOur Census asks students and staff how they really use technology: what they can access, how confident they feel, what keeps them safe and where they need support.\n\nOver the coming weeks we will share what one West Midlands secondary school told us, and what we think schools should do about it.\n\nFollow along. If you lead a school, trust or council in the region, we would love to hear from you.\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalLiteracy #WestMidlands #YouthLed",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P01.png",
+      "alt": "Dark green banner with the Refract Foundation logo and the words Know your digital future."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "Know your digital future.\n\nRefract is a youth-led initiative in the West Midlands. We close gaps in digital skills, confidence and opportunity, from basic smartphone use to online safety and AI.\n\nOur Census asks students and staff how they really use technology: what they can access, how confident they feel, what keeps them safe and where they need support.\n\nOver the coming weeks we will share what one West Midlands secondary school told us, and what we think schools should do about it.\n\nFollow along. If you lead a school, trust or council in the region, we would love to hear from you.\n\nLink in bio.\n\n#DigitalLiteracy #WestMidlands #YouthLed",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P01_ig.png",
+      "alt": "Dark green banner with the Refract Foundation logo and the words Know your digital future."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 2,
+   "id": "P02",
+   "date": "2026-12-07",
+   "format": "stat",
+   "linkedin": {
+    "text": "90% of the students we surveyed use AI tools.\n\n31% use them regularly. 59% use them sometimes. About one in ten say they never have.\n\nThat was one West Midlands secondary school: 261 students in Years 7 to 9. AI is not coming to the classroom. It is already there.\n\nThe question for schools is not whether pupils use it. It is whether anyone has shown them how to use it well.\n\nMore on that soon.\n\nhttps://refractfoundation.org/our-work/census\n\n#AIinEducation #DigitalLiteracy #WestMidlands",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P02.png",
+       "alt": "Blue card with the number 90 percent and the text: of students use AI tools, regularly or sometimes."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "90% of the students we surveyed use AI tools.\n\n31% use them regularly. 59% use them sometimes. About one in ten say they never have.\n\nThat was one West Midlands secondary school: 261 students in Years 7 to 9. AI is not coming to the classroom. It is already there.\n\nThe question for schools is not whether pupils use it. It is whether anyone has shown them how to use it well.\n\nMore on that soon.\n\nhttps://refractfoundation.org/our-work/census\n\n#AIinEducation #DigitalLiteracy #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P02.png",
+      "alt": "Blue card with the number 90 percent and the text: of students use AI tools, regularly or sometimes."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "90% of the students we surveyed use AI tools.\n\n31% use them regularly. 59% use them sometimes. About one in ten say they never have.\n\nThat was one West Midlands secondary school: 261 students in Years 7 to 9. AI is not coming to the classroom. It is already there.\n\nThe question for schools is not whether pupils use it. It is whether anyone has shown them how to use it well.\n\nMore on that soon.\n\nLink in bio.\n\n#AIinEducation #DigitalLiteracy #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P02.png",
+      "alt": "Blue card with the number 90 percent and the text: of students use AI tools, regularly or sometimes."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 3,
+   "id": "P03",
+   "date": "2026-12-09",
+   "format": "stat",
+   "linkedin": {
+    "text": "Earlier in this series: 90% of students use AI tools.\n\nHere is the other side: only 63% say they have been taught to use them safely, effectively and responsibly. 19% say they have not. 18% are not sure.\n\nMore than a third have not been taught, or cannot say whether they have.\n\nThat gap is a teaching opportunity. Our report recommends clear guidance on safe, responsible and effective AI use, taught across subjects. Not banned. Not ignored.\n\nhttps://refractfoundation.org/our-work/census\n\n#AIinEducation #OnlineSafety #WestMidlands",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P03.png",
+       "alt": "Light card with the number 63 percent and the text: have been taught to use AI safely, effectively and responsibly."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "Earlier in this series: 90% of students use AI tools.\n\nHere is the other side: only 63% say they have been taught to use them safely, effectively and responsibly. 19% say they have not. 18% are not sure.\n\nMore than a third have not been taught, or cannot say whether they have.\n\nThat gap is a teaching opportunity. Our report recommends clear guidance on safe, responsible and effective AI use, taught across subjects. Not banned. Not ignored.\n\nhttps://refractfoundation.org/our-work/census\n\n#AIinEducation #OnlineSafety #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P03.png",
+      "alt": "Light card with the number 63 percent and the text: have been taught to use AI safely, effectively and responsibly."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "Earlier in this series: 90% of students use AI tools.\n\nHere is the other side: only 63% say they have been taught to use them safely, effectively and responsibly. 19% say they have not. 18% are not sure.\n\nMore than a third have not been taught, or cannot say whether they have.\n\nThat gap is a teaching opportunity. Our report recommends clear guidance on safe, responsible and effective AI use, taught across subjects. Not banned. Not ignored.\n\nLink in bio.\n\n#AIinEducation #OnlineSafety #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P03.png",
+      "alt": "Light card with the number 63 percent and the text: have been taught to use AI safely, effectively and responsibly."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 4,
+   "id": "P04",
+   "date": "2026-12-11",
+   "format": "carousel",
+   "linkedin": {
+    "text": "We asked 261 students in Years 7 to 9 how they use technology.\n\nHere are six findings from the Ormiston Sandwell Community Academy Census 2025/26, a report published by The Refract Foundation:\n\n→ 90% use AI tools\n→ 96% have a smartphone outside school\n→ 36% have clicked on something that later felt unsafe\n→ 63% have been taught to use AI safely\n→ 3.28 out of 5: confidence sending emails and attachments, the lowest of any skill\n→ And one in six has no laptop\n\nSwipe for the detail. Full report: https://refractfoundation.org/our-work/census/institutions/osca/2025-26\n\n#DigitalLiteracy #OnlineSafety #WestMidlands",
+    "asset": {
+     "type": "document",
+     "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/pdf/P04.pdf",
+     "title": "We asked 261 students in Years 7 to 9 how they use technology.",
+     "thumbnailUrl": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P04_01.png"
+    }
+   },
+   "facebook": {
+    "text": "We asked 261 students in Years 7 to 9 how they use technology.\n\nHere are six findings from the Ormiston Sandwell Community Academy Census 2025/26, a report published by The Refract Foundation:\n\n→ 90% use AI tools\n→ 96% have a smartphone outside school\n→ 36% have clicked on something that later felt unsafe\n→ 63% have been taught to use AI safely\n→ 3.28 out of 5: confidence sending emails and attachments, the lowest of any skill\n→ And one in six has no laptop\n\nSwipe for the detail. Full report: https://refractfoundation.org/our-work/census/institutions/osca/2025-26\n\n#DigitalLiteracy #OnlineSafety #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P04_01.png",
+      "alt": "Seven-slide carousel. Six slides each show one finding from the Census report of 261 students, then a closing slide pointing to the full report. Slide 1 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P04_02.png",
+      "alt": "Seven-slide carousel. Six slides each show one finding from the Census report of 261 students, then a closing slide pointing to the full report. Slide 2 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P04_03.png",
+      "alt": "Seven-slide carousel. Six slides each show one finding from the Census report of 261 students, then a closing slide pointing to the full report. Slide 3 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P04_04.png",
+      "alt": "Seven-slide carousel. Six slides each show one finding from the Census report of 261 students, then a closing slide pointing to the full report. Slide 4 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P04_05.png",
+      "alt": "Seven-slide carousel. Six slides each show one finding from the Census report of 261 students, then a closing slide pointing to the full report. Slide 5 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P04_06.png",
+      "alt": "Seven-slide carousel. Six slides each show one finding from the Census report of 261 students, then a closing slide pointing to the full report. Slide 6 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P04_07.png",
+      "alt": "Seven-slide carousel. Six slides each show one finding from the Census report of 261 students, then a closing slide pointing to the full report. Slide 7 of 7."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "We asked 261 students in Years 7 to 9 how they use technology.\n\nHere are six findings from the Ormiston Sandwell Community Academy Census 2025/26, a report published by The Refract Foundation:\n\n→ 90% use AI tools\n→ 96% have a smartphone outside school\n→ 36% have clicked on something that later felt unsafe\n→ 63% have been taught to use AI safely\n→ 3.28 out of 5: confidence sending emails and attachments, the lowest of any skill\n→ And one in six has no laptop\n\nSwipe for the detail. Full report: link in bio.\n\n#DigitalLiteracy #OnlineSafety #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P04_01.png",
+      "alt": "Seven-slide carousel. Six slides each show one finding from the Census report of 261 students, then a closing slide pointing to the full report. Slide 1 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P04_02.png",
+      "alt": "Seven-slide carousel. Six slides each show one finding from the Census report of 261 students, then a closing slide pointing to the full report. Slide 2 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P04_03.png",
+      "alt": "Seven-slide carousel. Six slides each show one finding from the Census report of 261 students, then a closing slide pointing to the full report. Slide 3 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P04_04.png",
+      "alt": "Seven-slide carousel. Six slides each show one finding from the Census report of 261 students, then a closing slide pointing to the full report. Slide 4 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P04_05.png",
+      "alt": "Seven-slide carousel. Six slides each show one finding from the Census report of 261 students, then a closing slide pointing to the full report. Slide 5 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P04_06.png",
+      "alt": "Seven-slide carousel. Six slides each show one finding from the Census report of 261 students, then a closing slide pointing to the full report. Slide 6 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P04_07.png",
+      "alt": "Seven-slide carousel. Six slides each show one finding from the Census report of 261 students, then a closing slide pointing to the full report. Slide 7 of 7."
+     }
+    ]
+   },
+   "flags": "Names the school. The report page is public; confirm the school is happy to be named in social posts."
+  },
+  {
+   "order": 5,
+   "id": "P05",
+   "date": "2026-12-14",
+   "format": "stat",
+   "linkedin": {
+    "text": "36% of students have clicked on something online that later felt unsafe or suspicious.\n\n70% have received a suspicious message or scam attempt. 69% say they can identify a scam email or message.\n\nConfidence is encouraging. Real scams are built to catch confident people out.\n\nScenario-based practice is one of the recommendations in our report.\n\nWhat is one scam your school has talked through in lessons?\n\nhttps://refractfoundation.org/our-work/census\n\n#OnlineSafety #Safeguarding #WestMidlands",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P05.png",
+       "alt": "Blue card with the number 36 percent and the text: have clicked on something online that later felt unsafe or suspicious."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "36% of students have clicked on something online that later felt unsafe or suspicious.\n\n70% have received a suspicious message or scam attempt. 69% say they can identify a scam email or message.\n\nConfidence is encouraging. Real scams are built to catch confident people out.\n\nScenario-based practice is one of the recommendations in our report.\n\nWhat is one scam your school has talked through in lessons?\n\nhttps://refractfoundation.org/our-work/census\n\n#OnlineSafety #Safeguarding #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P05.png",
+      "alt": "Blue card with the number 36 percent and the text: have clicked on something online that later felt unsafe or suspicious."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "36% of students have clicked on something online that later felt unsafe or suspicious.\n\n70% have received a suspicious message or scam attempt. 69% say they can identify a scam email or message.\n\nConfidence is encouraging. Real scams are built to catch confident people out.\n\nScenario-based practice is one of the recommendations in our report.\n\nWhat is one scam your school has talked through in lessons?\n\nLink in bio.\n\n#OnlineSafety #Safeguarding #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P05.png",
+      "alt": "Blue card with the number 36 percent and the text: have clicked on something online that later felt unsafe or suspicious."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 6,
+   "id": "P06",
+   "date": "2026-12-16",
+   "format": "quote",
+   "linkedin": {
+    "text": "One of six recommendations from our school report:\n\nDeliver regular, scenario-based cybersecurity education covering phishing, scams, password management and account recovery.\n\nWhy scenarios? Because 60% of students know what to do if their account is hacked, and 20% do not. Knowing what a scam looks like is one skill. Knowing what to do next is another.\n\nEvery Census report ends with recommendations like this, tied to what that school's own pupils told us.\n\nhttps://refractfoundation.org/our-work/census\n\n#CyberSecurity #OnlineSafety #Schools",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P06.png",
+       "alt": "Light card reading: Recommendation 1 of 6. Deliver regular, scenario-based cybersecurity education."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "One of six recommendations from our school report:\n\nDeliver regular, scenario-based cybersecurity education covering phishing, scams, password management and account recovery.\n\nWhy scenarios? Because 60% of students know what to do if their account is hacked, and 20% do not. Knowing what a scam looks like is one skill. Knowing what to do next is another.\n\nEvery Census report ends with recommendations like this, tied to what that school's own pupils told us.\n\nhttps://refractfoundation.org/our-work/census\n\n#CyberSecurity #OnlineSafety #Schools",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P06.png",
+      "alt": "Light card reading: Recommendation 1 of 6. Deliver regular, scenario-based cybersecurity education."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "One of six recommendations from our school report:\n\nDeliver regular, scenario-based cybersecurity education covering phishing, scams, password management and account recovery.\n\nWhy scenarios? Because 60% of students know what to do if their account is hacked, and 20% do not. Knowing what a scam looks like is one skill. Knowing what to do next is another.\n\nEvery Census report ends with recommendations like this, tied to what that school's own pupils told us.\n\nLink in bio.\n\n#CyberSecurity #OnlineSafety #Schools",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P06.png",
+      "alt": "Light card reading: Recommendation 1 of 6. Deliver regular, scenario-based cybersecurity education."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 7,
+   "id": "P08",
+   "date": "2026-12-18",
+   "format": "stat",
+   "linkedin": {
+    "text": "One in six students has no laptop. Over one in three has no desktop computer.\n\nSmartphones are almost everywhere: 96% of students have one outside school. But a phone is not a full substitute for a laptop when you need to write a document, use specialist software or complete coursework.\n\n39% use a family member's laptop. 16% have no laptop access at all.\n\nAccess is not a yes or no question. It is about which device, whose, and when.\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalInclusion #DigitalDivide #WestMidlands",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P08.png",
+       "alt": "Light blue card with the words 1 in 6 and the text: students has no access to a laptop."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "One in six students has no laptop. Over one in three has no desktop computer.\n\nSmartphones are almost everywhere: 96% of students have one outside school. But a phone is not a full substitute for a laptop when you need to write a document, use specialist software or complete coursework.\n\n39% use a family member's laptop. 16% have no laptop access at all.\n\nAccess is not a yes or no question. It is about which device, whose, and when.\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalInclusion #DigitalDivide #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P08.png",
+      "alt": "Light blue card with the words 1 in 6 and the text: students has no access to a laptop."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "One in six students has no laptop. Over one in three has no desktop computer.\n\nSmartphones are almost everywhere: 96% of students have one outside school. But a phone is not a full substitute for a laptop when you need to write a document, use specialist software or complete coursework.\n\n39% use a family member's laptop. 16% have no laptop access at all.\n\nAccess is not a yes or no question. It is about which device, whose, and when.\n\nLink in bio.\n\n#DigitalInclusion #DigitalDivide #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P08.png",
+      "alt": "Light blue card with the words 1 in 6 and the text: students has no access to a laptop."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 8,
+   "id": "P09",
+   "date": "2026-12-21",
+   "format": "quote",
+   "linkedin": {
+    "text": "We asked students how they would like to improve their digital skills.\n\n34% said videos. 34% said short lessons in school. 29% said step-by-step guides. 17% wanted one-to-one help. A third (33%) said they already feel well supported.\n\nThe pattern points to practical, clear and short.\n\nIf you teach computing or PSHE, does that match what you see?\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalSkills #Teaching #WestMidlands",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P09.png",
+       "alt": "Blue card reading: Videos. Short lessons. Step-by-step guides. With the percentages of students who chose each."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "We asked students how they would like to improve their digital skills.\n\n34% said videos. 34% said short lessons in school. 29% said step-by-step guides. 17% wanted one-to-one help. A third (33%) said they already feel well supported.\n\nThe pattern points to practical, clear and short.\n\nIf you teach computing or PSHE, does that match what you see?\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalSkills #Teaching #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P09.png",
+      "alt": "Blue card reading: Videos. Short lessons. Step-by-step guides. With the percentages of students who chose each."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "We asked students how they would like to improve their digital skills.\n\n34% said videos. 34% said short lessons in school. 29% said step-by-step guides. 17% wanted one-to-one help. A third (33%) said they already feel well supported.\n\nThe pattern points to practical, clear and short.\n\nIf you teach computing or PSHE, does that match what you see?\n\nLink in bio.\n\n#DigitalSkills #Teaching #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P09.png",
+      "alt": "Blue card reading: Videos. Short lessons. Step-by-step guides. With the percentages of students who chose each."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 9,
+   "id": "P10",
+   "date": "2026-12-23",
+   "format": "banner",
+   "linkedin": {
+    "text": "We are building a picture of digital skills across the West Midlands, and we would like your school in it.\n\nCensus is free. It takes a class about 5 to 7 minutes, and nobody's name is collected. You get a report with the results, trends and suggested focus areas.\n\nWe are working with schools across Birmingham, Coventry, Dudley, Sandwell, Solihull, Walsall and Wolverhampton.\n\nIf you lead a school, computing or safeguarding, send us a message. We will call at a time that suits you.\n\nhttps://refractfoundation.org/our-work/census\n\n#Schools #DigitalLiteracy #WestMidlands",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P10.png",
+       "alt": "Dark green banner reading: See where your pupils stand. Census is free."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "We are building a picture of digital skills across the West Midlands, and we would like your school in it.\n\nCensus is free. It takes a class about 5 to 7 minutes, and nobody's name is collected. You get a report with the results, trends and suggested focus areas.\n\nWe are working with schools across Birmingham, Coventry, Dudley, Sandwell, Solihull, Walsall and Wolverhampton.\n\nIf you lead a school, computing or safeguarding, send us a message. We will call at a time that suits you.\n\nhttps://refractfoundation.org/our-work/census\n\n#Schools #DigitalLiteracy #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P10.png",
+      "alt": "Dark green banner reading: See where your pupils stand. Census is free."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "We are building a picture of digital skills across the West Midlands, and we would like your school in it.\n\nCensus is free. It takes a class about 5 to 7 minutes, and nobody's name is collected. You get a report with the results, trends and suggested focus areas.\n\nWe are working with schools across Birmingham, Coventry, Dudley, Sandwell, Solihull, Walsall and Wolverhampton.\n\nIf you lead a school, computing or safeguarding, send us a message. We will call at a time that suits you.\n\nLink in bio.\n\n#Schools #DigitalLiteracy #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P10_ig.png",
+      "alt": "Dark green banner reading: See where your pupils stand. Census is free."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 10,
+   "id": "P12",
+   "date": "2026-12-28",
+   "format": "carousel",
+   "linkedin": {
+    "text": "What does it take to run Census in your school?\n\nFive steps, about three hours of staff time, and a report at the end.\n\n1. A conversation\n2. A short agreement and a letter home\n3. A 20-minute staff briefing\n4. One lesson\n5. Your report and a walk-through call\n\nSwipe for what happens at each step. Want to talk it through? Send us a message.\n\nhttps://refractfoundation.org/our-work/census\n\n#Schools #DigitalLiteracy #WestMidlands",
+    "asset": {
+     "type": "document",
+     "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/pdf/P12.pdf",
+     "title": "What does it take to run Census in your school?",
+     "thumbnailUrl": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P12_01.png"
+    }
+   },
+   "facebook": {
+    "text": "What does it take to run Census in your school?\n\nFive steps, about three hours of staff time, and a report at the end.\n\n1. A conversation\n2. A short agreement and a letter home\n3. A 20-minute staff briefing\n4. One lesson\n5. Your report and a walk-through call\n\nSwipe for what happens at each step. Want to talk it through? Send us a message.\n\nhttps://refractfoundation.org/our-work/census\n\n#Schools #DigitalLiteracy #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P12_01.png",
+      "alt": "Seven-slide carousel explaining the five steps of running Census in a school, from first conversation to report. Slide 1 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P12_02.png",
+      "alt": "Seven-slide carousel explaining the five steps of running Census in a school, from first conversation to report. Slide 2 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P12_03.png",
+      "alt": "Seven-slide carousel explaining the five steps of running Census in a school, from first conversation to report. Slide 3 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P12_04.png",
+      "alt": "Seven-slide carousel explaining the five steps of running Census in a school, from first conversation to report. Slide 4 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P12_05.png",
+      "alt": "Seven-slide carousel explaining the five steps of running Census in a school, from first conversation to report. Slide 5 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P12_06.png",
+      "alt": "Seven-slide carousel explaining the five steps of running Census in a school, from first conversation to report. Slide 6 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P12_07.png",
+      "alt": "Seven-slide carousel explaining the five steps of running Census in a school, from first conversation to report. Slide 7 of 7."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "What does it take to run Census in your school?\n\nFive steps, about three hours of staff time, and a report at the end.\n\n1. A conversation\n2. A short agreement and a letter home\n3. A 20-minute staff briefing\n4. One lesson\n5. Your report and a walk-through call\n\nSwipe for what happens at each step. Want to talk it through? Send us a message.\n\nLink in bio.\n\n#Schools #DigitalLiteracy #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P12_01.png",
+      "alt": "Seven-slide carousel explaining the five steps of running Census in a school, from first conversation to report. Slide 1 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P12_02.png",
+      "alt": "Seven-slide carousel explaining the five steps of running Census in a school, from first conversation to report. Slide 2 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P12_03.png",
+      "alt": "Seven-slide carousel explaining the five steps of running Census in a school, from first conversation to report. Slide 3 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P12_04.png",
+      "alt": "Seven-slide carousel explaining the five steps of running Census in a school, from first conversation to report. Slide 4 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P12_05.png",
+      "alt": "Seven-slide carousel explaining the five steps of running Census in a school, from first conversation to report. Slide 5 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P12_06.png",
+      "alt": "Seven-slide carousel explaining the five steps of running Census in a school, from first conversation to report. Slide 6 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P12_07.png",
+      "alt": "Seven-slide carousel explaining the five steps of running Census in a school, from first conversation to report. Slide 7 of 7."
+     }
+    ]
+   },
+   "flags": "Confirm the three-hours and 20-minute briefing figures match the final onboarding process."
+  },
+  {
+   "order": 11,
+   "id": "P13",
+   "date": "2026-12-30",
+   "format": "stat",
+   "linkedin": {
+    "text": "75% of students say they feel safe online.\n\nThat is good news. Here is the other half: 36% have clicked on something that later felt unsafe or suspicious.\n\nFeeling safe and being safe are not the same thing. Both matter. A school needs to know where the two diverge.\n\nThat is what Census is for. It takes a few minutes per student and collects no names. Want to see what it would show for your school? Send us a message.\n\nhttps://refractfoundation.org/our-work/census\n\n#OnlineSafety #Safeguarding #WestMidlands",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P13.png",
+       "alt": "Blue card with the number 75 percent and the text: of students feel safe online. 36 percent have clicked something that later felt unsafe."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "75% of students say they feel safe online.\n\nThat is good news. Here is the other half: 36% have clicked on something that later felt unsafe or suspicious.\n\nFeeling safe and being safe are not the same thing. Both matter. A school needs to know where the two diverge.\n\nThat is what Census is for. It takes a few minutes per student and collects no names. Want to see what it would show for your school? Send us a message.\n\nhttps://refractfoundation.org/our-work/census\n\n#OnlineSafety #Safeguarding #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P13.png",
+      "alt": "Blue card with the number 75 percent and the text: of students feel safe online. 36 percent have clicked something that later felt unsafe."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "75% of students say they feel safe online.\n\nThat is good news. Here is the other half: 36% have clicked on something that later felt unsafe or suspicious.\n\nFeeling safe and being safe are not the same thing. Both matter. A school needs to know where the two diverge.\n\nThat is what Census is for. It takes a few minutes per student and collects no names. Want to see what it would show for your school? Send us a message.\n\nLink in bio.\n\n#OnlineSafety #Safeguarding #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P13.png",
+      "alt": "Blue card with the number 75 percent and the text: of students feel safe online. 36 percent have clicked something that later felt unsafe."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 12,
+   "id": "P14",
+   "date": "2027-01-04",
+   "format": "quote",
+   "linkedin": {
+    "text": "Made by young people, for young people.\n\nRefract is entirely youth-led. Young people shape what we ask, what we find and what we recommend.\n\nWhy does that matter? Because young people notice things adults miss, and the people who live with digital exclusion are best placed to name it.\n\nIf you work with young people in the West Midlands, we would love to hear how you might work with us.\n\nhttps://refractfoundation.org\n\n#YouthVoice #YouthLed #WestMidlands",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P14.png",
+       "alt": "Dark green card reading: Made by young people, for young people. Refract is entirely youth-led."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "Made by young people, for young people.\n\nRefract is entirely youth-led. Young people shape what we ask, what we find and what we recommend.\n\nWhy does that matter? Because young people notice things adults miss, and the people who live with digital exclusion are best placed to name it.\n\nIf you work with young people in the West Midlands, we would love to hear how you might work with us.\n\nhttps://refractfoundation.org\n\n#YouthVoice #YouthLed #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P14.png",
+      "alt": "Dark green card reading: Made by young people, for young people. Refract is entirely youth-led."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "Made by young people, for young people.\n\nRefract is entirely youth-led. Young people shape what we ask, what we find and what we recommend.\n\nWhy does that matter? Because young people notice things adults miss, and the people who live with digital exclusion are best placed to name it.\n\nIf you work with young people in the West Midlands, we would love to hear how you might work with us.\n\nLink in bio.\n\n#YouthVoice #YouthLed #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P14.png",
+      "alt": "Dark green card reading: Made by young people, for young people. Refract is entirely youth-led."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 13,
+   "id": "P15",
+   "date": "2027-01-06",
+   "format": "stat",
+   "linkedin": {
+    "text": "Students are most confident with smartphones (4.66 out of 5). They are least confident sending emails and attachments (3.28).\n\nThat is the gap between everyday technology and the digital skills of study and work. A student can be fast on a phone and still unsure how to attach a file to an email.\n\nOur recommendation: more practice with professional digital skills, including email, file management and collaboration, across the curriculum.\n\nWhat do you wish every school leaver could do on a computer?\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalSkills #Employability #WestMidlands",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P15.png",
+       "alt": "Light card with 3.28 out of 5 and the text: student confidence sending emails and attachments, the lowest of any skill."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "Students are most confident with smartphones (4.66 out of 5). They are least confident sending emails and attachments (3.28).\n\nThat is the gap between everyday technology and the digital skills of study and work. A student can be fast on a phone and still unsure how to attach a file to an email.\n\nOur recommendation: more practice with professional digital skills, including email, file management and collaboration, across the curriculum.\n\nWhat do you wish every school leaver could do on a computer?\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalSkills #Employability #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P15.png",
+      "alt": "Light card with 3.28 out of 5 and the text: student confidence sending emails and attachments, the lowest of any skill."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "Students are most confident with smartphones (4.66 out of 5). They are least confident sending emails and attachments (3.28).\n\nThat is the gap between everyday technology and the digital skills of study and work. A student can be fast on a phone and still unsure how to attach a file to an email.\n\nOur recommendation: more practice with professional digital skills, including email, file management and collaboration, across the curriculum.\n\nWhat do you wish every school leaver could do on a computer?\n\nLink in bio.\n\n#DigitalSkills #Employability #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P15.png",
+      "alt": "Light card with 3.28 out of 5 and the text: student confidence sending emails and attachments, the lowest of any skill."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 14,
+   "id": "P16",
+   "date": "2027-01-08",
+   "format": "carousel",
+   "linkedin": {
+    "text": "AI is part of everyday learning for students at Ormiston Sandwell Community Academy.\n\nWe asked 261 students in Years 7 to 9:\n\n→ 90% have used AI tools\n→ 61% use them for homework help\n→ 46% say AI helps learning more than it harms, 40% say a mix of both, 5% say it harms more\n→ 63% have been taught to use it safely\n\nOur report recommends teaching responsible, critical and ethical use instead of trying to prevent it.\n\nSwipe for the numbers. Full report: https://refractfoundation.org/our-work/census/institutions/osca/2025-26\n\n#AIinEducation #DigitalLiteracy #WestMidlands",
+    "asset": {
+     "type": "document",
+     "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/pdf/P16.pdf",
+     "title": "AI is part of everyday learning for students at Ormiston Sandwell Comm",
+     "thumbnailUrl": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P16_01.png"
+    }
+   },
+   "facebook": {
+    "text": "AI is part of everyday learning for students at Ormiston Sandwell Community Academy.\n\nWe asked 261 students in Years 7 to 9:\n\n→ 90% have used AI tools\n→ 61% use them for homework help\n→ 46% say AI helps learning more than it harms, 40% say a mix of both, 5% say it harms more\n→ 63% have been taught to use it safely\n\nOur report recommends teaching responsible, critical and ethical use instead of trying to prevent it.\n\nSwipe for the numbers. Full report: https://refractfoundation.org/our-work/census/institutions/osca/2025-26\n\n#AIinEducation #DigitalLiteracy #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P16_01.png",
+      "alt": "Seven-slide carousel on AI use among 261 students: how many use it, what for, whether it helps or harms, and whether they have been taught to use it well. Slide 1 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P16_02.png",
+      "alt": "Seven-slide carousel on AI use among 261 students: how many use it, what for, whether it helps or harms, and whether they have been taught to use it well. Slide 2 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P16_03.png",
+      "alt": "Seven-slide carousel on AI use among 261 students: how many use it, what for, whether it helps or harms, and whether they have been taught to use it well. Slide 3 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P16_04.png",
+      "alt": "Seven-slide carousel on AI use among 261 students: how many use it, what for, whether it helps or harms, and whether they have been taught to use it well. Slide 4 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P16_05.png",
+      "alt": "Seven-slide carousel on AI use among 261 students: how many use it, what for, whether it helps or harms, and whether they have been taught to use it well. Slide 5 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P16_06.png",
+      "alt": "Seven-slide carousel on AI use among 261 students: how many use it, what for, whether it helps or harms, and whether they have been taught to use it well. Slide 6 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P16_07.png",
+      "alt": "Seven-slide carousel on AI use among 261 students: how many use it, what for, whether it helps or harms, and whether they have been taught to use it well. Slide 7 of 7."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "AI is part of everyday learning for students at Ormiston Sandwell Community Academy.\n\nWe asked 261 students in Years 7 to 9:\n\n→ 90% have used AI tools\n→ 61% use them for homework help\n→ 46% say AI helps learning more than it harms, 40% say a mix of both, 5% say it harms more\n→ 63% have been taught to use it safely\n\nOur report recommends teaching responsible, critical and ethical use instead of trying to prevent it.\n\nSwipe for the numbers. Full report: link in bio.\n\n#AIinEducation #DigitalLiteracy #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P16_01.png",
+      "alt": "Seven-slide carousel on AI use among 261 students: how many use it, what for, whether it helps or harms, and whether they have been taught to use it well. Slide 1 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P16_02.png",
+      "alt": "Seven-slide carousel on AI use among 261 students: how many use it, what for, whether it helps or harms, and whether they have been taught to use it well. Slide 2 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P16_03.png",
+      "alt": "Seven-slide carousel on AI use among 261 students: how many use it, what for, whether it helps or harms, and whether they have been taught to use it well. Slide 3 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P16_04.png",
+      "alt": "Seven-slide carousel on AI use among 261 students: how many use it, what for, whether it helps or harms, and whether they have been taught to use it well. Slide 4 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P16_05.png",
+      "alt": "Seven-slide carousel on AI use among 261 students: how many use it, what for, whether it helps or harms, and whether they have been taught to use it well. Slide 5 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P16_06.png",
+      "alt": "Seven-slide carousel on AI use among 261 students: how many use it, what for, whether it helps or harms, and whether they have been taught to use it well. Slide 6 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P16_07.png",
+      "alt": "Seven-slide carousel on AI use among 261 students: how many use it, what for, whether it helps or harms, and whether they have been taught to use it well. Slide 7 of 7."
+     }
+    ]
+   },
+   "flags": "Names the school."
+  },
+  {
+   "order": 15,
+   "id": "P18",
+   "date": "2027-01-11",
+   "format": "stat",
+   "linkedin": {
+    "text": "7 in 10 students have received a suspicious message or scam attempt.\n\nSo did 15 of the 16 staff members we surveyed. Scams do not care about your year group or your job title.\n\n69% of students say they can identify a scam email or message.\n\nStaff numbers are small and indicative, but the point holds: everyone in a school is a target.\n\nDoes your school train staff and students together?\n\nhttps://refractfoundation.org/our-work/census\n\n#Scams #OnlineSafety #Schools",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P18.png",
+       "alt": "Blue card with the number 70 percent and the text: of students have received a suspicious message or scam attempt."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "7 in 10 students have received a suspicious message or scam attempt.\n\nSo did 15 of the 16 staff members we surveyed. Scams do not care about your year group or your job title.\n\n69% of students say they can identify a scam email or message.\n\nStaff numbers are small and indicative, but the point holds: everyone in a school is a target.\n\nDoes your school train staff and students together?\n\nhttps://refractfoundation.org/our-work/census\n\n#Scams #OnlineSafety #Schools",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P18.png",
+      "alt": "Blue card with the number 70 percent and the text: of students have received a suspicious message or scam attempt."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "7 in 10 students have received a suspicious message or scam attempt.\n\nSo did 15 of the 16 staff members we surveyed. Scams do not care about your year group or your job title.\n\n69% of students say they can identify a scam email or message.\n\nStaff numbers are small and indicative, but the point holds: everyone in a school is a target.\n\nDoes your school train staff and students together?\n\nLink in bio.\n\n#Scams #OnlineSafety #Schools",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P18.png",
+      "alt": "Blue card with the number 70 percent and the text: of students have received a suspicious message or scam attempt."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 16,
+   "id": "P19",
+   "date": "2027-01-13",
+   "format": "stat",
+   "linkedin": {
+    "text": "60% of students know what to do if their account is hacked. 20% do not. 20% are not sure.\n\nIt is one of the clearest gaps in the data. Students can spot scams. Fewer know how to recover when one gets through.\n\nA short, practical lesson helps: change the password, tell an adult, check where else you used it, turn on two-step sign-in. Repeated, not once.\n\nWhat would you add to the list?\n\nhttps://refractfoundation.org/our-work/census\n\n#CyberSecurity #OnlineSafety #Schools",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P19.png",
+       "alt": "Light blue card with the number 60 percent and the text: know what to do if their account is hacked. 1 in 5 does not."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "60% of students know what to do if their account is hacked. 20% do not. 20% are not sure.\n\nIt is one of the clearest gaps in the data. Students can spot scams. Fewer know how to recover when one gets through.\n\nA short, practical lesson helps: change the password, tell an adult, check where else you used it, turn on two-step sign-in. Repeated, not once.\n\nWhat would you add to the list?\n\nhttps://refractfoundation.org/our-work/census\n\n#CyberSecurity #OnlineSafety #Schools",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P19.png",
+      "alt": "Light blue card with the number 60 percent and the text: know what to do if their account is hacked. 1 in 5 does not."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "60% of students know what to do if their account is hacked. 20% do not. 20% are not sure.\n\nIt is one of the clearest gaps in the data. Students can spot scams. Fewer know how to recover when one gets through.\n\nA short, practical lesson helps: change the password, tell an adult, check where else you used it, turn on two-step sign-in. Repeated, not once.\n\nWhat would you add to the list?\n\nLink in bio.\n\n#CyberSecurity #OnlineSafety #Schools",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P19.png",
+      "alt": "Light blue card with the number 60 percent and the text: know what to do if their account is hacked. 1 in 5 does not."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 17,
+   "id": "P21",
+   "date": "2027-01-15",
+   "format": "carousel",
+   "linkedin": {
+    "text": "Students can spot scams. Responding to one is harder.\n\nFrom our Census at one West Midlands secondary (261 students, Years 7 to 9):\n\n→ 69% can identify a scam email or message\n→ 70% have received one\n→ 36% have clicked on something that later felt unsafe\n→ 60% know what to do if their account is hacked\n\nSwipe for the full picture and our recommendation.\n\nhttps://refractfoundation.org/our-work/census\n\n#Scams #CyberSecurity #OnlineSafety",
+    "asset": {
+     "type": "document",
+     "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/pdf/P21.pdf",
+     "title": "Students can spot scams. Responding to one is harder.",
+     "thumbnailUrl": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P21_01.png"
+    }
+   },
+   "facebook": {
+    "text": "Students can spot scams. Responding to one is harder.\n\nFrom our Census at one West Midlands secondary (261 students, Years 7 to 9):\n\n→ 69% can identify a scam email or message\n→ 70% have received one\n→ 36% have clicked on something that later felt unsafe\n→ 60% know what to do if their account is hacked\n\nSwipe for the full picture and our recommendation.\n\nhttps://refractfoundation.org/our-work/census\n\n#Scams #CyberSecurity #OnlineSafety",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P21_01.png",
+      "alt": "Six-slide carousel comparing how many students can spot scams with how many know what to do when an account is hacked. Slide 1 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P21_02.png",
+      "alt": "Six-slide carousel comparing how many students can spot scams with how many know what to do when an account is hacked. Slide 2 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P21_03.png",
+      "alt": "Six-slide carousel comparing how many students can spot scams with how many know what to do when an account is hacked. Slide 3 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P21_04.png",
+      "alt": "Six-slide carousel comparing how many students can spot scams with how many know what to do when an account is hacked. Slide 4 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P21_05.png",
+      "alt": "Six-slide carousel comparing how many students can spot scams with how many know what to do when an account is hacked. Slide 5 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P21_06.png",
+      "alt": "Six-slide carousel comparing how many students can spot scams with how many know what to do when an account is hacked. Slide 6 of 6."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "Students can spot scams. Responding to one is harder.\n\nFrom our Census at one West Midlands secondary (261 students, Years 7 to 9):\n\n→ 69% can identify a scam email or message\n→ 70% have received one\n→ 36% have clicked on something that later felt unsafe\n→ 60% know what to do if their account is hacked\n\nSwipe for the full picture and our recommendation.\n\nLink in bio.\n\n#Scams #CyberSecurity #OnlineSafety",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P21_01.png",
+      "alt": "Six-slide carousel comparing how many students can spot scams with how many know what to do when an account is hacked. Slide 1 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P21_02.png",
+      "alt": "Six-slide carousel comparing how many students can spot scams with how many know what to do when an account is hacked. Slide 2 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P21_03.png",
+      "alt": "Six-slide carousel comparing how many students can spot scams with how many know what to do when an account is hacked. Slide 3 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P21_04.png",
+      "alt": "Six-slide carousel comparing how many students can spot scams with how many know what to do when an account is hacked. Slide 4 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P21_05.png",
+      "alt": "Six-slide carousel comparing how many students can spot scams with how many know what to do when an account is hacked. Slide 5 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P21_06.png",
+      "alt": "Six-slide carousel comparing how many students can spot scams with how many know what to do when an account is hacked. Slide 6 of 6."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 18,
+   "id": "P22",
+   "date": "2027-01-18",
+   "format": "quote",
+   "linkedin": {
+    "text": "Recommendation: embed digital literacy across the curriculum, not only in computing lessons.\n\nA student writes in English, researches in history and presents in science. They use digital skills everywhere. In our school report, 76% say they learn digital skills at school, and half also teach themselves from YouTube or online.\n\nIf digital skills belong to every subject, they need to be part of every subject's teaching.\n\nTeachers: where does this already happen in your school?\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalLiteracy #Curriculum #Teaching",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P22.png",
+       "alt": "Light card reading: Recommendation 2 of 6. Embed digital literacy across the curriculum, not only in computing lessons."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "Recommendation: embed digital literacy across the curriculum, not only in computing lessons.\n\nA student writes in English, researches in history and presents in science. They use digital skills everywhere. In our school report, 76% say they learn digital skills at school, and half also teach themselves from YouTube or online.\n\nIf digital skills belong to every subject, they need to be part of every subject's teaching.\n\nTeachers: where does this already happen in your school?\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalLiteracy #Curriculum #Teaching",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P22.png",
+      "alt": "Light card reading: Recommendation 2 of 6. Embed digital literacy across the curriculum, not only in computing lessons."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "Recommendation: embed digital literacy across the curriculum, not only in computing lessons.\n\nA student writes in English, researches in history and presents in science. They use digital skills everywhere. In our school report, 76% say they learn digital skills at school, and half also teach themselves from YouTube or online.\n\nIf digital skills belong to every subject, they need to be part of every subject's teaching.\n\nTeachers: where does this already happen in your school?\n\nLink in bio.\n\n#DigitalLiteracy #Curriculum #Teaching",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P22.png",
+      "alt": "Light card reading: Recommendation 2 of 6. Embed digital literacy across the curriculum, not only in computing lessons."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 19,
+   "id": "P27",
+   "date": "2027-01-20",
+   "format": "quote",
+   "linkedin": {
+    "text": "Recommendation: develop clear guidance on safe, responsible and effective AI use in learning.\n\nStudents told us: 90% use AI tools, 63% have been taught to use them well. Staff told us (16 responses, indicative): 14 of 16 have not been taught to use AI safely and responsibly, and half do not yet feel able to guide students.\n\nNobody is to blame. AI moved faster than training. But schools can close the gap quickly, together.\n\nWhat does your school's AI guidance look like?\n\nhttps://refractfoundation.org/our-work/census\n\n#AIinEducation #Schools #Teaching",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P27.png",
+       "alt": "Blue card reading: Recommendation 3 of 6. Develop clear guidance on safe, responsible AI use."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "Recommendation: develop clear guidance on safe, responsible and effective AI use in learning.\n\nStudents told us: 90% use AI tools, 63% have been taught to use them well. Staff told us (16 responses, indicative): 14 of 16 have not been taught to use AI safely and responsibly, and half do not yet feel able to guide students.\n\nNobody is to blame. AI moved faster than training. But schools can close the gap quickly, together.\n\nWhat does your school's AI guidance look like?\n\nhttps://refractfoundation.org/our-work/census\n\n#AIinEducation #Schools #Teaching",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P27.png",
+      "alt": "Blue card reading: Recommendation 3 of 6. Develop clear guidance on safe, responsible AI use."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "Recommendation: develop clear guidance on safe, responsible and effective AI use in learning.\n\nStudents told us: 90% use AI tools, 63% have been taught to use them well. Staff told us (16 responses, indicative): 14 of 16 have not been taught to use AI safely and responsibly, and half do not yet feel able to guide students.\n\nNobody is to blame. AI moved faster than training. But schools can close the gap quickly, together.\n\nWhat does your school's AI guidance look like?\n\nLink in bio.\n\n#AIinEducation #Schools #Teaching",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P27.png",
+      "alt": "Blue card reading: Recommendation 3 of 6. Develop clear guidance on safe, responsible AI use."
+     }
+    ]
+   },
+   "flags": "Uses indicative staff figures (16 staff)."
+  },
+  {
+   "order": 20,
+   "id": "P28",
+   "date": "2027-01-22",
+   "format": "stat",
+   "linkedin": {
+    "text": "46% of students say AI helps their learning more than it harms. 40% say it is a mix of both. 5% say it harms more.\n\nStudents are more thoughtful about AI than the headlines suggest. Only 5% think it does more harm than good, and four in ten see both sides.\n\nThat is a good starting point for teaching critical use. Ask your students what they think. They may have more to say than you expect.\n\nhttps://refractfoundation.org/our-work/census\n\n#AIinEducation #StudentVoice #Schools",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P28.png",
+       "alt": "Blue card with the number 46 percent and the text: say AI helps their learning more than it harms it. Only 5 percent say it harms more."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "46% of students say AI helps their learning more than it harms. 40% say it is a mix of both. 5% say it harms more.\n\nStudents are more thoughtful about AI than the headlines suggest. Only 5% think it does more harm than good, and four in ten see both sides.\n\nThat is a good starting point for teaching critical use. Ask your students what they think. They may have more to say than you expect.\n\nhttps://refractfoundation.org/our-work/census\n\n#AIinEducation #StudentVoice #Schools",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P28.png",
+      "alt": "Blue card with the number 46 percent and the text: say AI helps their learning more than it harms it. Only 5 percent say it harms more."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "46% of students say AI helps their learning more than it harms. 40% say it is a mix of both. 5% say it harms more.\n\nStudents are more thoughtful about AI than the headlines suggest. Only 5% think it does more harm than good, and four in ten see both sides.\n\nThat is a good starting point for teaching critical use. Ask your students what they think. They may have more to say than you expect.\n\nLink in bio.\n\n#AIinEducation #StudentVoice #Schools",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P28.png",
+      "alt": "Blue card with the number 46 percent and the text: say AI helps their learning more than it harms it. Only 5 percent say it harms more."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 21,
+   "id": "P29",
+   "date": "2027-01-25",
+   "format": "carousel",
+   "linkedin": {
+    "text": "What do teachers and staff think? We surveyed 16 staff at the same school.\n\nSmall sample, so treat these as indicative. But some things are worth noting:\n\n→ 15 of 16 have received a scam attempt\n→ 14 of 16 have not been taught to use AI safely and responsibly\n→ 8 of 16 cannot yet guide students on AI\n→ Only 44% say their digital training is sufficient\n\nSwipe for the full picture. Staff are part of it too.\n\nhttps://refractfoundation.org/our-work/census\n\n#Teaching #CPD #OnlineSafety",
+    "asset": {
+     "type": "document",
+     "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/pdf/P29.pdf",
+     "title": "What do teachers and staff think? We surveyed 16 staff at the same sch",
+     "thumbnailUrl": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P29_01.png"
+    }
+   },
+   "facebook": {
+    "text": "What do teachers and staff think? We surveyed 16 staff at the same school.\n\nSmall sample, so treat these as indicative. But some things are worth noting:\n\n→ 15 of 16 have received a scam attempt\n→ 14 of 16 have not been taught to use AI safely and responsibly\n→ 8 of 16 cannot yet guide students on AI\n→ Only 44% say their digital training is sufficient\n\nSwipe for the full picture. Staff are part of it too.\n\nhttps://refractfoundation.org/our-work/census\n\n#Teaching #CPD #OnlineSafety",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P29_01.png",
+      "alt": "Seven-slide carousel with findings from a survey of 16 staff: scams, AI training, confidence and digital training. Slide 1 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P29_02.png",
+      "alt": "Seven-slide carousel with findings from a survey of 16 staff: scams, AI training, confidence and digital training. Slide 2 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P29_03.png",
+      "alt": "Seven-slide carousel with findings from a survey of 16 staff: scams, AI training, confidence and digital training. Slide 3 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P29_04.png",
+      "alt": "Seven-slide carousel with findings from a survey of 16 staff: scams, AI training, confidence and digital training. Slide 4 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P29_05.png",
+      "alt": "Seven-slide carousel with findings from a survey of 16 staff: scams, AI training, confidence and digital training. Slide 5 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P29_06.png",
+      "alt": "Seven-slide carousel with findings from a survey of 16 staff: scams, AI training, confidence and digital training. Slide 6 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P29_07.png",
+      "alt": "Seven-slide carousel with findings from a survey of 16 staff: scams, AI training, confidence and digital training. Slide 7 of 7."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "What do teachers and staff think? We surveyed 16 staff at the same school.\n\nSmall sample, so treat these as indicative. But some things are worth noting:\n\n→ 15 of 16 have received a scam attempt\n→ 14 of 16 have not been taught to use AI safely and responsibly\n→ 8 of 16 cannot yet guide students on AI\n→ Only 44% say their digital training is sufficient\n\nSwipe for the full picture. Staff are part of it too.\n\nLink in bio.\n\n#Teaching #CPD #OnlineSafety",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P29_01.png",
+      "alt": "Seven-slide carousel with findings from a survey of 16 staff: scams, AI training, confidence and digital training. Slide 1 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P29_02.png",
+      "alt": "Seven-slide carousel with findings from a survey of 16 staff: scams, AI training, confidence and digital training. Slide 2 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P29_03.png",
+      "alt": "Seven-slide carousel with findings from a survey of 16 staff: scams, AI training, confidence and digital training. Slide 3 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P29_04.png",
+      "alt": "Seven-slide carousel with findings from a survey of 16 staff: scams, AI training, confidence and digital training. Slide 4 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P29_05.png",
+      "alt": "Seven-slide carousel with findings from a survey of 16 staff: scams, AI training, confidence and digital training. Slide 5 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P29_06.png",
+      "alt": "Seven-slide carousel with findings from a survey of 16 staff: scams, AI training, confidence and digital training. Slide 6 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P29_07.png",
+      "alt": "Seven-slide carousel with findings from a survey of 16 staff: scams, AI training, confidence and digital training. Slide 7 of 7."
+     }
+    ]
+   },
+   "flags": "Small sample (16 staff). Always labelled indicative; do not add staff breakdowns."
+  },
+  {
+   "order": 22,
+   "id": "P26",
+   "date": "2027-01-27",
+   "format": "stat",
+   "linkedin": {
+    "text": "84% of students have had internet safety lessons.\n\nSo why do 36% say they have clicked on something that later felt unsafe, and why do 40% not know what to do if their account is hacked, or are unsure?\n\nBecause knowing and doing are different. Lessons tell students what a scam is. Practice shows them what to do when the message arrives.\n\nOur view: the answer is not more lessons. It is more practice.\n\nhttps://refractfoundation.org/our-work/census\n\n#OnlineSafety #Teaching #Schools",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P26.png",
+       "alt": "Light card with the number 84 percent and the text: have had internet safety lessons. So why the gap in what to do?"
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "84% of students have had internet safety lessons.\n\nSo why do 36% say they have clicked on something that later felt unsafe, and why do 40% not know what to do if their account is hacked, or are unsure?\n\nBecause knowing and doing are different. Lessons tell students what a scam is. Practice shows them what to do when the message arrives.\n\nOur view: the answer is not more lessons. It is more practice.\n\nhttps://refractfoundation.org/our-work/census\n\n#OnlineSafety #Teaching #Schools",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P26.png",
+      "alt": "Light card with the number 84 percent and the text: have had internet safety lessons. So why the gap in what to do?"
+     }
+    ]
+   },
+   "instagram": {
+    "text": "84% of students have had internet safety lessons.\n\nSo why do 36% say they have clicked on something that later felt unsafe, and why do 40% not know what to do if their account is hacked, or are unsure?\n\nBecause knowing and doing are different. Lessons tell students what a scam is. Practice shows them what to do when the message arrives.\n\nOur view: the answer is not more lessons. It is more practice.\n\nLink in bio.\n\n#OnlineSafety #Teaching #Schools",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P26.png",
+      "alt": "Light card with the number 84 percent and the text: have had internet safety lessons. So why the gap in what to do?"
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 23,
+   "id": "P31",
+   "date": "2027-01-29",
+   "format": "stat",
+   "linkedin": {
+    "text": "Almost everyone has a phone. Not everyone has a computer.\n\n37% of students have no access to a desktop computer. 16% have no laptop. 23% have no tablet. 4% have no smartphone.\n\nBut 98% get online at home. The issue is not whether students are connected. It is what they are connected on.\n\nFor homework that needs a keyboard, a document or specialist software, that matters.\n\nWhat does your school do for students without a device at home?\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalInclusion #DigitalDivide #WestMidlands",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P31.png",
+       "alt": "Light blue card with the number 37 percent and the text: of students have no desktop computer. 98 percent get online at home."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "Almost everyone has a phone. Not everyone has a computer.\n\n37% of students have no access to a desktop computer. 16% have no laptop. 23% have no tablet. 4% have no smartphone.\n\nBut 98% get online at home. The issue is not whether students are connected. It is what they are connected on.\n\nFor homework that needs a keyboard, a document or specialist software, that matters.\n\nWhat does your school do for students without a device at home?\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalInclusion #DigitalDivide #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P31.png",
+      "alt": "Light blue card with the number 37 percent and the text: of students have no desktop computer. 98 percent get online at home."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "Almost everyone has a phone. Not everyone has a computer.\n\n37% of students have no access to a desktop computer. 16% have no laptop. 23% have no tablet. 4% have no smartphone.\n\nBut 98% get online at home. The issue is not whether students are connected. It is what they are connected on.\n\nFor homework that needs a keyboard, a document or specialist software, that matters.\n\nWhat does your school do for students without a device at home?\n\nLink in bio.\n\n#DigitalInclusion #DigitalDivide #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P31.png",
+      "alt": "Light blue card with the number 37 percent and the text: of students have no desktop computer. 98 percent get online at home."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 24,
+   "id": "P32",
+   "date": "2027-02-01",
+   "format": "carousel",
+   "linkedin": {
+    "text": "Who has what? Device access at Ormiston Sandwell Community Academy, from our 2025/26 Census of 261 students in Years 7 to 9.\n\n→ 98% get online at home\n→ 96% have a smartphone outside school\n→ 16% have no laptop\n→ 37% have no desktop\n\nSwipe for the chart and what we recommend. Full report: https://refractfoundation.org/our-work/census/institutions/osca/2025-26\n\n#DigitalInclusion #DigitalDivide #WestMidlands",
+    "asset": {
+     "type": "document",
+     "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/pdf/P32.pdf",
+     "title": "Who has what? Device access at Ormiston Sandwell Community Academy, fr",
+     "thumbnailUrl": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P32_01.png"
+    }
+   },
+   "facebook": {
+    "text": "Who has what? Device access at Ormiston Sandwell Community Academy, from our 2025/26 Census of 261 students in Years 7 to 9.\n\n→ 98% get online at home\n→ 96% have a smartphone outside school\n→ 16% have no laptop\n→ 37% have no desktop\n\nSwipe for the chart and what we recommend. Full report: https://refractfoundation.org/our-work/census/institutions/osca/2025-26\n\n#DigitalInclusion #DigitalDivide #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P32_01.png",
+      "alt": "Six-slide carousel charting device access among 261 students, showing which devices students lack, and a recommendation. Slide 1 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P32_02.png",
+      "alt": "Six-slide carousel charting device access among 261 students, showing which devices students lack, and a recommendation. Slide 2 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P32_03.png",
+      "alt": "Six-slide carousel charting device access among 261 students, showing which devices students lack, and a recommendation. Slide 3 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P32_04.png",
+      "alt": "Six-slide carousel charting device access among 261 students, showing which devices students lack, and a recommendation. Slide 4 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P32_05.png",
+      "alt": "Six-slide carousel charting device access among 261 students, showing which devices students lack, and a recommendation. Slide 5 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P32_06.png",
+      "alt": "Six-slide carousel charting device access among 261 students, showing which devices students lack, and a recommendation. Slide 6 of 6."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "Who has what? Device access at Ormiston Sandwell Community Academy, from our 2025/26 Census of 261 students in Years 7 to 9.\n\n→ 98% get online at home\n→ 96% have a smartphone outside school\n→ 16% have no laptop\n→ 37% have no desktop\n\nSwipe for the chart and what we recommend. Full report: link in bio.\n\n#DigitalInclusion #DigitalDivide #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P32_01.png",
+      "alt": "Six-slide carousel charting device access among 261 students, showing which devices students lack, and a recommendation. Slide 1 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P32_02.png",
+      "alt": "Six-slide carousel charting device access among 261 students, showing which devices students lack, and a recommendation. Slide 2 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P32_03.png",
+      "alt": "Six-slide carousel charting device access among 261 students, showing which devices students lack, and a recommendation. Slide 3 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P32_04.png",
+      "alt": "Six-slide carousel charting device access among 261 students, showing which devices students lack, and a recommendation. Slide 4 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P32_05.png",
+      "alt": "Six-slide carousel charting device access among 261 students, showing which devices students lack, and a recommendation. Slide 5 of 6."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P32_06.png",
+      "alt": "Six-slide carousel charting device access among 261 students, showing which devices students lack, and a recommendation. Slide 6 of 6."
+     }
+    ]
+   },
+   "flags": "Names the school."
+  },
+  {
+   "order": 25,
+   "id": "P33",
+   "date": "2027-02-03",
+   "format": "quote",
+   "linkedin": {
+    "text": "Recommendation: identify students facing digital disadvantage and offer targeted support.\n\nThat could be device access schemes, extra training or personalised help. In our school report, one in six students has no laptop and over a third have no desktop. Some students need more than a lesson. They need a device and someone to show them how to use it.\n\nIf you work on digital inclusion in the West Midlands, we would love to compare notes.\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalInclusion #WestMidlands #Schools",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P33.png",
+       "alt": "Light card reading: Recommendation 4 of 6. Identify students facing digital disadvantage."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "Recommendation: identify students facing digital disadvantage and offer targeted support.\n\nThat could be device access schemes, extra training or personalised help. In our school report, one in six students has no laptop and over a third have no desktop. Some students need more than a lesson. They need a device and someone to show them how to use it.\n\nIf you work on digital inclusion in the West Midlands, we would love to compare notes.\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalInclusion #WestMidlands #Schools",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P33.png",
+      "alt": "Light card reading: Recommendation 4 of 6. Identify students facing digital disadvantage."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "Recommendation: identify students facing digital disadvantage and offer targeted support.\n\nThat could be device access schemes, extra training or personalised help. In our school report, one in six students has no laptop and over a third have no desktop. Some students need more than a lesson. They need a device and someone to show them how to use it.\n\nIf you work on digital inclusion in the West Midlands, we would love to compare notes.\n\nLink in bio.\n\n#DigitalInclusion #WestMidlands #Schools",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P33.png",
+      "alt": "Light card reading: Recommendation 4 of 6. Identify students facing digital disadvantage."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 26,
+   "id": "P34",
+   "date": "2027-02-05",
+   "format": "stat",
+   "linkedin": {
+    "text": "Half of students (50%) teach themselves digital skills through YouTube and online videos. 49% learn from friends or family.\n\nSchool is still the main route: 76% learn digital skills in lessons. But students are clearly building skills elsewhere too.\n\nThat shows curiosity. It is also a reminder that what they find online is not always right. Help them judge what to trust.\n\nWhere did you learn your digital skills?\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalSkills #Learning #WestMidlands",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P34.png",
+       "alt": "Blue card with the number 50 percent and the text: teach themselves digital skills from YouTube and online videos."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "Half of students (50%) teach themselves digital skills through YouTube and online videos. 49% learn from friends or family.\n\nSchool is still the main route: 76% learn digital skills in lessons. But students are clearly building skills elsewhere too.\n\nThat shows curiosity. It is also a reminder that what they find online is not always right. Help them judge what to trust.\n\nWhere did you learn your digital skills?\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalSkills #Learning #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P34.png",
+      "alt": "Blue card with the number 50 percent and the text: teach themselves digital skills from YouTube and online videos."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "Half of students (50%) teach themselves digital skills through YouTube and online videos. 49% learn from friends or family.\n\nSchool is still the main route: 76% learn digital skills in lessons. But students are clearly building skills elsewhere too.\n\nThat shows curiosity. It is also a reminder that what they find online is not always right. Help them judge what to trust.\n\nWhere did you learn your digital skills?\n\nLink in bio.\n\n#DigitalSkills #Learning #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P34.png",
+      "alt": "Blue card with the number 50 percent and the text: teach themselves digital skills from YouTube and online videos."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 27,
+   "id": "P25",
+   "date": "2027-02-08",
+   "format": "carousel",
+   "linkedin": {
+    "text": "Safer Internet Day is tomorrow. Here are five things 261 students in Years 7 to 9 told us about staying safe online (Ormiston Sandwell Community Academy Census 2025/26):\n\n1. 84% have had internet safety lessons\n2. 70% have received a scam or suspicious message\n3. 36% have clicked on something that later felt unsafe\n4. 60% know what to do if their account is hacked\n5. 75% feel safe online\n\nLessons are landing. Practice is the gap.\n\nSwipe for the detail. Want to see what Census would show for your school? Message us.\n\nhttps://refractfoundation.org/our-work/census/institutions/osca/2025-26\n\n#SaferInternetDay #OnlineSafety #Schools",
+    "asset": {
+     "type": "document",
+     "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/pdf/P25.pdf",
+     "title": "Safer Internet Day is tomorrow. Here are five things 261 students in Y",
+     "thumbnailUrl": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P25_01.png"
+    }
+   },
+   "facebook": {
+    "text": "Safer Internet Day is tomorrow. Here are five things 261 students in Years 7 to 9 told us about staying safe online (Ormiston Sandwell Community Academy Census 2025/26):\n\n1. 84% have had internet safety lessons\n2. 70% have received a scam or suspicious message\n3. 36% have clicked on something that later felt unsafe\n4. 60% know what to do if their account is hacked\n5. 75% feel safe online\n\nLessons are landing. Practice is the gap.\n\nSwipe for the detail. Want to see what Census would show for your school? Message us.\n\nhttps://refractfoundation.org/our-work/census/institutions/osca/2025-26\n\n#SaferInternetDay #OnlineSafety #Schools",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P25_01.png",
+      "alt": "Seven-slide carousel with five findings about online safety from 261 students, ending with an offer of a free class activity. Slide 1 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P25_02.png",
+      "alt": "Seven-slide carousel with five findings about online safety from 261 students, ending with an offer of a free class activity. Slide 2 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P25_03.png",
+      "alt": "Seven-slide carousel with five findings about online safety from 261 students, ending with an offer of a free class activity. Slide 3 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P25_04.png",
+      "alt": "Seven-slide carousel with five findings about online safety from 261 students, ending with an offer of a free class activity. Slide 4 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P25_05.png",
+      "alt": "Seven-slide carousel with five findings about online safety from 261 students, ending with an offer of a free class activity. Slide 5 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P25_06.png",
+      "alt": "Seven-slide carousel with five findings about online safety from 261 students, ending with an offer of a free class activity. Slide 6 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P25_07.png",
+      "alt": "Seven-slide carousel with five findings about online safety from 261 students, ending with an offer of a free class activity. Slide 7 of 7."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "Safer Internet Day is tomorrow. Here are five things 261 students in Years 7 to 9 told us about staying safe online (Ormiston Sandwell Community Academy Census 2025/26):\n\n1. 84% have had internet safety lessons\n2. 70% have received a scam or suspicious message\n3. 36% have clicked on something that later felt unsafe\n4. 60% know what to do if their account is hacked\n5. 75% feel safe online\n\nLessons are landing. Practice is the gap.\n\nSwipe for the detail. Want to see what Census would show for your school? Message us.\n\nLink in bio.\n\n#SaferInternetDay #OnlineSafety #Schools",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P25_01.png",
+      "alt": "Seven-slide carousel with five findings about online safety from 261 students, ending with an offer of a free class activity. Slide 1 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P25_02.png",
+      "alt": "Seven-slide carousel with five findings about online safety from 261 students, ending with an offer of a free class activity. Slide 2 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P25_03.png",
+      "alt": "Seven-slide carousel with five findings about online safety from 261 students, ending with an offer of a free class activity. Slide 3 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P25_04.png",
+      "alt": "Seven-slide carousel with five findings about online safety from 261 students, ending with an offer of a free class activity. Slide 4 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P25_05.png",
+      "alt": "Seven-slide carousel with five findings about online safety from 261 students, ending with an offer of a free class activity. Slide 5 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P25_06.png",
+      "alt": "Seven-slide carousel with five findings about online safety from 261 students, ending with an offer of a free class activity. Slide 6 of 7."
+     },
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P25_07.png",
+      "alt": "Seven-slide carousel with five findings about online safety from 261 students, ending with an offer of a free class activity. Slide 7 of 7."
+     }
+    ]
+   },
+   "flags": "Names the school. Post on Mon 8 Feb, the day before Safer Internet Day (expected 9 Feb 2027; confirm)."
+  },
+  {
+   "order": 28,
+   "id": "P36",
+   "date": "2027-02-10",
+   "format": "quote",
+   "linkedin": {
+    "text": "Recommendation: repeat Census every year.\n\nOne snapshot is useful. A trend is powerful. Repeating lets a school track new intakes, see whether an intervention worked and spot problems early.\n\nIf you would like to talk about running Census at your school, send us a message.\n\nhttps://refractfoundation.org/our-work/census\n\n#Schools #DataInformed #WestMidlands",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P36.png",
+       "alt": "Dark green card reading: Recommendation 5 of 6. Repeat the Census every year."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "Recommendation: repeat Census every year.\n\nOne snapshot is useful. A trend is powerful. Repeating lets a school track new intakes, see whether an intervention worked and spot problems early.\n\nIf you would like to talk about running Census at your school, send us a message.\n\nhttps://refractfoundation.org/our-work/census\n\n#Schools #DataInformed #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P36.png",
+      "alt": "Dark green card reading: Recommendation 5 of 6. Repeat the Census every year."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "Recommendation: repeat Census every year.\n\nOne snapshot is useful. A trend is powerful. Repeating lets a school track new intakes, see whether an intervention worked and spot problems early.\n\nIf you would like to talk about running Census at your school, send us a message.\n\nLink in bio.\n\n#Schools #DataInformed #WestMidlands",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P36.png",
+      "alt": "Dark green card reading: Recommendation 5 of 6. Repeat the Census every year."
+     }
+    ]
+   },
+   "flags": ""
+  },
+  {
+   "order": 29,
+   "id": "P37",
+   "date": "2027-02-12",
+   "format": "stat",
+   "linkedin": {
+    "text": "14 of the 16 staff we surveyed have not been taught to use AI safely and responsibly.\n\nSmall group, indicative results, but worth listening to. Half of them (8 of 16) also say they cannot yet guide students on using AI.\n\nStudents are using AI before most have been taught to, and staff are in the same position. If students and staff are learning together, schools might as well plan for it.\n\nCPD on AI: what is working in your school?\n\nhttps://refractfoundation.org/our-work/census\n\n#AIinEducation #CPD #Teaching",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P37.png",
+       "alt": "Light card with 14 of 16 and the text: staff surveyed have not been taught to use AI safely and responsibly."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "14 of the 16 staff we surveyed have not been taught to use AI safely and responsibly.\n\nSmall group, indicative results, but worth listening to. Half of them (8 of 16) also say they cannot yet guide students on using AI.\n\nStudents are using AI before most have been taught to, and staff are in the same position. If students and staff are learning together, schools might as well plan for it.\n\nCPD on AI: what is working in your school?\n\nhttps://refractfoundation.org/our-work/census\n\n#AIinEducation #CPD #Teaching",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P37.png",
+      "alt": "Light card with 14 of 16 and the text: staff surveyed have not been taught to use AI safely and responsibly."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "14 of the 16 staff we surveyed have not been taught to use AI safely and responsibly.\n\nSmall group, indicative results, but worth listening to. Half of them (8 of 16) also say they cannot yet guide students on using AI.\n\nStudents are using AI before most have been taught to, and staff are in the same position. If students and staff are learning together, schools might as well plan for it.\n\nCPD on AI: what is working in your school?\n\nLink in bio.\n\n#AIinEducation #CPD #Teaching",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P37.png",
+      "alt": "Light card with 14 of 16 and the text: staff surveyed have not been taught to use AI safely and responsibly."
+     }
+    ]
+   },
+   "flags": "Small sample (16 staff). Labelled indicative."
+  },
+  {
+   "order": 30,
+   "id": "P39",
+   "date": "2027-02-15",
+   "format": "quote",
+   "linkedin": {
+    "text": "The last of our six recommendations: practise professional digital skills such as email, file management and collaboration.\n\nStudents rated their confidence sending emails and attachments at 3.28 out of 5, the lowest of any skill, and well below smartphone use at 4.66. These are the skills of college, apprenticeships and work, and they need practice, not just a mention.\n\nThe six, in full: embed digital literacy across subjects; practise professional skills; run regular scenario-based cybersecurity education; give clear guidance on safe AI use; support digitally disadvantaged students; repeat Census every year.\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalSkills #Employability #Schools",
+    "asset": {
+     "type": "images",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P39.png",
+       "alt": "Blue card reading: Recommendation 6 of 6. Practise professional digital skills: email, file management and collaboration."
+      }
+     ]
+    }
+   },
+   "facebook": {
+    "text": "The last of our six recommendations: practise professional digital skills such as email, file management and collaboration.\n\nStudents rated their confidence sending emails and attachments at 3.28 out of 5, the lowest of any skill, and well below smartphone use at 4.66. These are the skills of college, apprenticeships and work, and they need practice, not just a mention.\n\nThe six, in full: embed digital literacy across subjects; practise professional skills; run regular scenario-based cybersecurity education; give clear guidance on safe AI use; support digitally disadvantaged students; repeat Census every year.\n\nhttps://refractfoundation.org/our-work/census\n\n#DigitalSkills #Employability #Schools",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P39.png",
+      "alt": "Blue card reading: Recommendation 6 of 6. Practise professional digital skills: email, file management and collaboration."
+     }
+    ]
+   },
+   "instagram": {
+    "text": "The last of our six recommendations: practise professional digital skills such as email, file management and collaboration.\n\nStudents rated their confidence sending emails and attachments at 3.28 out of 5, the lowest of any skill, and well below smartphone use at 4.66. These are the skills of college, apprenticeships and work, and they need practice, not just a mention.\n\nThe six, in full: embed digital literacy across subjects; practise professional skills; run regular scenario-based cybersecurity education; give clear guidance on safe AI use; support digitally disadvantaged students; repeat Census every year.\n\nLink in bio.\n\n#DigitalSkills #Employability #Schools",
+    "images": [
+     {
+      "url": "https://raw.githubusercontent.com/refractfoundation/social-temp/main/img/P39.png",
+      "alt": "Blue card reading: Recommendation 6 of 6. Practise professional digital skills: email, file management and collaboration."
+     }
+    ]
+   },
+   "flags": ""
+  }
+ ]
+}
